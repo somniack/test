@@ -1,0 +1,26 @@
+{
+  "UserAgent": "aws-amplify-cli/2.0",
+  "Version": "1.0",
+  "IdentityManager": {
+    "Default": {}
+  },
+  "CognitoUserPool": {
+    "Default": {
+      "PoolId": "YOUR_USER_POOL_ID",
+      "AppClientId": "YOUR_CLIENT_ID",
+      "Region": "us-east-1"
+    }
+  },
+  "CognitoIdentity": {
+    "Default": {
+      "PoolId": "YOUR_IDENTITY_POOL_ID",
+      "Region": "us-east-1"
+    }
+  },
+  "S3TransferUtility": {
+    "Default": {
+      "Bucket": "YOUR_S3_BUCKET_NAME",
+      "Region": "us-east-1"
+    }
+  }
+}
